@@ -1,0 +1,225 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f3eb;
+    color: #213d33;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 6%;
+    background: #123b32;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.links {
+    display: flex;
+    gap: 18px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    min-height: 440px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    color: white;
+    background:
+        linear-gradient(120deg, #123b32e8, #32694dbb),
+        linear-gradient(35deg, #174a39, #8d9c63);
+}
+
+.badge {
+    border: 1px solid #ffffff80;
+    border-radius: 25px;
+    padding: 9px 18px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 80px);
+    letter-spacing: -3px;
+    margin: 18px 0 5px;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.5;
+    max-width: 600px;
+}
+
+.primary-btn {
+    background: #edc477;
+    color: #17392d;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    max-width: 1300px;
+    margin: auto;
+    padding: 40px 5%;
+}
+
+h2 {
+    font-size: 34px;
+    margin: 0;
+}
+
+.subtitle {
+    color: #53675c;
+}
+
+#search {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px 20px;
+    font-size: 16px;
+    border: 1px solid #b7c6bb;
+    border-radius: 30px;
+    margin: 15px 0;
+    background: white;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filters button {
+    padding: 11px 20px;
+    border: 1px solid #b7c6bb;
+    background: white;
+    color: #213d33;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.filters button.active,
+.filters button:hover {
+    background: #165b49;
+    color: white;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    border-radius: 18px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 5px 18px #17392d18;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-art {
+    height: 165px;
+    display: grid;
+    place-items: center;
+    font-size: 72px;
+}
+
+.Heritage {
+    background: linear-gradient(135deg, #e4bd83, #f3e4cc);
+}
+
+.Nature {
+    background: linear-gradient(135deg, #99c8a9, #dcebd5);
+}
+
+.Spiritual {
+    background: linear-gradient(135deg, #c3b2d8, #ece1f5);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.category {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #17634c;
+}
+
+.card h3 {
+    font-size: 24px;
+    margin: 10px 0;
+}
+
+.card p {
+    color: #52665b;
+    line-height: 1.6;
+}
+
+.map-btn {
+    display: inline-block;
+    color: #165b49;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 2px solid #a7c9b6;
+    padding-bottom: 3px;
+}
+
+#about {
+    margin: 15px 5% 35px;
+    background: #dce9df;
+    padding: 28px;
+    border-radius: 18px;
+    line-height: 1.6;
+}
+
+footer {
+    background: #123b32;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .hero {
+        min-height: 360px;
+    }
+}
